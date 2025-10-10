@@ -1,0 +1,8 @@
+username,password,email,expected
+john123,Pass123$,john@example.com,true
+,pass123,john@example.com,false
+alice,short,alice@mail.com,false
+carol,password,carol@domain.com,false
+ab,Pass123$,valid@email.com,false
+short,Short1!,valid@mail.com,true
+dave321,passWORD$,dave@mail.com,false
